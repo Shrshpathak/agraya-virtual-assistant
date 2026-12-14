@@ -8,5 +8,7 @@ pypdf==5.0.1
 python-dotenv==1.0.1
 Faker==30.0.0
 
+pyarrow==17.0.0
+
 
 langchain-huggingface==0.1.0
